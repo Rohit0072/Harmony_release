@@ -1,11 +1,11 @@
 {
   "apk": {
-    "versionCode": 2,
-    "versionName": "1.0.1",
-    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.1/app-release.apk",
-    "sizeBytes": 15971456,
-    "sha256": "1eaf7a9602cbecdff224d2c2b3b3edeac2d798b6165ff213e5b58323b5eb0daa",
+    "versionCode": 3,
+    "versionName": "1.0.2",
+    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.2/app-release.apk",
+    "sizeBytes": 16020640,
+    "sha256": "9c1a863b3678512a35934e473b892b839ebc0df946f1e636714478b9ffe0b6d6",
     "forceUpdate": false,
-    "notes": "Fixed YouTube and YouTube Music playlist importer: parses wrapped backend JSON, adds InnerTube/Piped/HTML fallbacks, matches in parallel, and keeps unmatched songs as playable YouTube tracks."
+    "notes": "Local music folders with 2x2 mosaics, text-free abstract album covers, multi-select & safe delete for on-device tracks, and confirmation-protected playlist removal."
   }
 }
