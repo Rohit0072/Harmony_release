@@ -1,11 +1,11 @@
 {
   "apk": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.3/app-release.apk",
+    "versionCode": 5,
+    "versionName": "1.0.4",
+    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.4/app-release.apk",
     "sizeBytes": 16020640,
-    "sha256": "57166019c9fb8f97aa33bf1421343aa5e798328ae88a1eb4bad7a4599a6def83",
+    "sha256": "accf8a5379a513267c66835f26e0f89284a66de3930791067c421b508e219ee0",
     "forceUpdate": false,
-    "notes": "Local songs without artwork now show their generated text-free abstract cover in the full player, mini-player, and orbital queue."
+    "notes": "Fixed missing artist photos on dynamically expanded similar artists during onboarding."
   }
 }
