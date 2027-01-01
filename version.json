@@ -1,11 +1,11 @@
 {
   "apk": {
-    "versionCode": 7,
-    "versionName": "1.0.6",
-    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.6/app-release.apk",
+    "versionCode": 8,
+    "versionName": "1.0.7",
+    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.7/app-release.apk",
     "sizeBytes": 16020640,
-    "sha256": "41e62d68ff5dbe2f875f68c7f69ef4231c7b968c86fb62e2f34e5b893004f237",
+    "sha256": "592c172303785ccec1c91fafff27729080ed510f3a40699ec9ff37523ce65978",
     "forceUpdate": false,
-    "notes": "Fixed sudden crash when searching songs (duplicate recent search keys), added Search icon on Home header, and prevented repeated Back presses from quitting the app."
+    "notes": "Fixed YouTube song-switching bug where the previous track kept playing while cover art changed, fixed pipe-delimited YouTube title matching for movie songs (e.g., Dhurandhar), added in-memory stream URL caching for faster switching, and tightened fade-out handling."
   }
 }
