@@ -1,11 +1,11 @@
 {
   "apk": {
-    "versionCode": 5,
-    "versionName": "1.0.4",
-    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.4/app-release.apk",
+    "versionCode": 6,
+    "versionName": "1.0.5",
+    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.5/app-release.apk",
     "sizeBytes": 16020640,
-    "sha256": "accf8a5379a513267c66835f26e0f89284a66de3930791067c421b508e219ee0",
+    "sha256": "012112b0276a0ab34bbf6588fe96bf32e626d71a2abe92f66a014b01b16b4458",
     "forceUpdate": false,
-    "notes": "Fixed missing artist photos on dynamically expanded similar artists during onboarding."
+    "notes": "Tracks without artwork now display their generated text-free abstract cover in Recently Played (Home 3x3 grid), History, Library, and all song rows."
   }
 }
