@@ -1,11 +1,11 @@
 {
   "apk": {
-    "versionCode": 3,
-    "versionName": "1.0.2",
-    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.2/app-release.apk",
+    "versionCode": 4,
+    "versionName": "1.0.3",
+    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.3/app-release.apk",
     "sizeBytes": 16020640,
-    "sha256": "9c1a863b3678512a35934e473b892b839ebc0df946f1e636714478b9ffe0b6d6",
+    "sha256": "57166019c9fb8f97aa33bf1421343aa5e798328ae88a1eb4bad7a4599a6def83",
     "forceUpdate": false,
-    "notes": "Local music folders with 2x2 mosaics, text-free abstract album covers, multi-select & safe delete for on-device tracks, and confirmation-protected playlist removal."
+    "notes": "Local songs without artwork now show their generated text-free abstract cover in the full player, mini-player, and orbital queue."
   }
 }
