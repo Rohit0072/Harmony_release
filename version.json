@@ -1,10 +1,10 @@
-{
+﻿{
   "apk": {
     "versionCode": 1,
     "versionName": "1.0.0",
     "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.0/app-release.apk",
     "sizeBytes": 15971456,
-    "sha256": "bec27e29a9b704b4f2dbb0ee576b2e7568c727e46c4954015b140692f04c8fa3",
+    "sha256": "9a9f361a0340e2558ee9bc262ba552b440b02f0b93a7776f624da47a653bc166",
     "forceUpdate": false,
     "notes": "Redesigned notification card, fixed UUID synced playlists, mosaic playlist design, background auto-download updater."
   }
