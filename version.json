@@ -1,11 +1,11 @@
 {
   "apk": {
-    "versionCode": 8,
-    "versionName": "1.0.7",
-    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.7/app-release.apk",
-    "sizeBytes": 16020640,
-    "sha256": "592c172303785ccec1c91fafff27729080ed510f3a40699ec9ff37523ce65978",
+    "versionCode": 9,
+    "versionName": "1.0.8",
+    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.8/app-release.apk",
+    "sizeBytes": 16020644,
+    "sha256": "250ca84cb520ab169bd401be7dc1f510218ef965b8b32fe40f85316038ac5999",
     "forceUpdate": false,
-    "notes": "Fixed YouTube song-switching bug where the previous track kept playing while cover art changed, fixed pipe-delimited YouTube title matching for movie songs (e.g., Dhurandhar), added in-memory stream URL caching for faster switching, and tightened fade-out handling."
+    "notes": "Fixed YouTube playback skipping tracks (e.g., TANHA-Slowed) by promoting IOS 20.10.4 direct audio to Tier 1, bypassing ANDROID_VR LOGIN_REQUIRED errors, and filtering promo tags from fallback search queries."
   }
 }
