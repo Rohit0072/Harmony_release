@@ -1,11 +1,11 @@
 {
     "apk":  {
-                "versionCode":  11,
-                "versionName":  "1.0.10",
-                "url":  "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.10/app-release.apk",
+                "versionCode":  12,
+                "versionName":  "1.0.11",
+                "url":  "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.11/app-release.apk",
                 "sizeBytes":  16263600,
-                "sha256":  "91d102c052c83ef675657eb7c4ac6470acabafe1eb287a75014e7fcdc4656fb4",
+                "sha256":  "c29d867d4b6115b790654e9ff0831a9f06818541746d475e9f937cc1cfb20ecc",
                 "forceUpdate":  false,
-                "notes":  "v1.0.10: Bundled all 16 official SVG brand logos locally for instant offline-proof rendering on the Connect Sheet, restored the original YouTube resolver order (ANDROID_VR -\u003e JioSaavn -\u003e ANDROID -\u003e BotGuard) to avoid 1MB-capped IOS 20.10.4 HTTP 403 restarts, resumed playback position on transient errors instead of restarting at 0:00, fixed PlayerScreen tap passthrough to search results underneath, and increased the play bar Slider touch height to 40dp."
+                "notes":  "v1.0.11: Permanent fix for YouTube/Mix playlists skipping songs. Upgrades title matching across quotes, prefixes (Full Video/Lyrical), pipe and dash boundaries (Song - Movie | Actors, Artist: Song | Movie), scores every fallback query against its own target title, checks album/artist confirmation across all title segments, and expands generic label filtering (Dharma Productions, Shemaroo, Tips, Speed Records, VEVO)."
             }
 }
