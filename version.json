@@ -1,11 +1,11 @@
 {
   "apk": {
-    "versionCode": 9,
-    "versionName": "1.0.8",
-    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.8/app-release.apk",
-    "sizeBytes": 16020644,
-    "sha256": "250ca84cb520ab169bd401be7dc1f510218ef965b8b32fe40f85316038ac5999",
+    "versionCode": 10,
+    "versionName": "1.0.9",
+    "url": "https://github.com/Rohit0072/Harmony_release/releases/download/v1.0.9/app-release.apk",
+    "sizeBytes": 16241297,
+    "sha256": "789091585ffbd7c47a151d72a186a18a9a4b153048b3746748685f2f41e2dead",
     "forceUpdate": false,
-    "notes": "Fixed YouTube playback skipping tracks (e.g., TANHA-Slowed) by promoting IOS 20.10.4 direct audio to Tier 1, bypassing ANDROID_VR LOGIN_REQUIRED errors, and filtering promo tags from fallback search queries."
+    "notes": "Big update: YouTube Music WEB_REMIX songs-only search (no full movies), zero-key Spotify playlist import (auto-matched to JioSaavn/YT), Fast Pair-style Device Connect Sheet with 16 real SVG brand logos + 1,300-device Cloudflare catalog + live color-coded L/Case/R battery bars, per-device EQ memory, and hardened streaming/seek handling."
   }
 }
